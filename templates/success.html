@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container success-box">
+        <h1>thank you for your feedback!</h1>
+        <p>Your form has been submitted successfully.</p>
+        <h2>All Feedbacks:</h2>
+        <ul>
+            {% for i in feedbacks %}
+                <li>{{ i[0] }} -{{ i[1] }}</li>
+            {% endfor %}
+        </ul>
+        <a href="/">Go Back to Home</a>
+    </div>
+</body>
+</html>
